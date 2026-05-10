@@ -1,0 +1,7286 @@
+[
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_0",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "06:31"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "06:32"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "06:33"
+      },
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "04:55"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "06:36"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "06:37"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "06:39"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "06:41"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "06:44"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "06:46"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "06:48"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "06:49"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "06:51"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "06:54"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "06:56"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "06:59"
+      },
+      {
+        "name": "Hohetann",
+        "time": "07:00"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "07:02"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "07:04"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "07:07"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "07:10"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "07:12"
+      },
+      {
+        "name": "Wurzbach, Gesamtschule",
+        "time": "07:44"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_1",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "07:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "07:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "07:34"
+      },
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "07:35"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "07:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "07:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "07:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "07:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "07:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "07:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "07:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "07:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "07:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "07:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "07:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "08:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "08:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "08:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "08:05"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "08:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "08:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_2",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "08:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "08:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "08:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "08:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "08:38"
+      },
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "06:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "08:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "08:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "08:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "08:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "08:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "08:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "08:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "08:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "08:57"
+      },
+      {
+        "name": "Jägersruh, Alte Fabrik",
+        "time": "07:30"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "09:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "09:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "09:03"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "09:08"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "09:11"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_3",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "09:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "09:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "09:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "09:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "09:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "09:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "09:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "09:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "09:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "09:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "09:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "09:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "09:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "09:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "10:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "10:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "10:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "10:05"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "10:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "10:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_4",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "10:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "10:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "10:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "10:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "10:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "10:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "10:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "10:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "10:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "10:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "10:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "10:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "10:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "10:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "11:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "11:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "11:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "11:05"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "11:08"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "11:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "11:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_5",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "12:22"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "12:23"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "12:24"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:27"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "12:28"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "12:30"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "12:32"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "12:35"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "12:37"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "12:39"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "12:40"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "12:42"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "12:45"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "12:47"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "12:50"
+      },
+      {
+        "name": "Hohetann",
+        "time": "12:51"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "12:53"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "12:55"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "13:01"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "13:03"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_6",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "12:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "12:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "12:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "12:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "12:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "12:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "12:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "12:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "12:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "12:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "12:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "12:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "12:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "13:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "13:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "13:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "13:05"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "13:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "13:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_7",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "13:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "13:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "13:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "13:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "13:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "13:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "13:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "13:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "13:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "13:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "13:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "13:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "13:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "13:57"
+      },
+      {
+        "name": "Jägersruh, Alte Fabrik",
+        "time": "12:52"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "14:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "14:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "14:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "14:05"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "14:08"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "14:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "14:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_8",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "14:31"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "14:32"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "14:33"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "14:36"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "14:37"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "14:39"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "14:41"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "14:44"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "14:46"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "14:48"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "14:49"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "14:51"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "14:54"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "14:56"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "14:59"
+      },
+      {
+        "name": "Hohetann",
+        "time": "15:00"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "15:02"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "15:04"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "15:07"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "15:10"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "15:12"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_9",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "14:36"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "14:37"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "14:38"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "14:41"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "14:42"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "14:44"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "14:46"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "14:49"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "14:51"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "14:53"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "14:54"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "14:56"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "14:59"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "15:01"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "15:04"
+      },
+      {
+        "name": "Hohetann",
+        "time": "15:05"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "15:07"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "15:09"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "15:15"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "15:17"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_10",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "15:30"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "15:31"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "15:32"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "15:35"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "15:36"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "15:38"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "15:40"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "15:43"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "15:45"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "15:47"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "15:48"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "15:50"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "15:53"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "15:55"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "15:58"
+      },
+      {
+        "name": "Hohetann",
+        "time": "15:59"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "16:01"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "16:03"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "16:09"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "16:11"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_11",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "15:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "15:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "15:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "15:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "15:38"
+      },
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "14:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "15:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "15:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "15:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "15:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "15:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "15:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "15:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "15:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "15:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "16:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "16:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "16:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "16:05"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "16:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "16:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_12",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "16:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "16:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "16:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "16:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "16:38"
+      },
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "14:43"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "16:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "16:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "16:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "16:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "16:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "16:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "16:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "16:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "16:57"
+      },
+      {
+        "name": "Jägersruh, Alte Fabrik",
+        "time": "15:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "17:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "17:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "17:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "17:05"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "17:08"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "17:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "17:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_13",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "17:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "17:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "17:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "17:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "17:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "17:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "17:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "17:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "17:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "17:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "17:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "17:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "17:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "17:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "18:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "18:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "18:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "18:05"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "18:08"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "18:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "18:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_14",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "18:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "18:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "18:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "18:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "18:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "18:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "18:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "18:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "18:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "18:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "18:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "18:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "18:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "18:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "19:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "19:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "19:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "19:05"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "19:08"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "19:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "19:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_15",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "08:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "08:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "08:34"
+      },
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "05:55"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "08:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "08:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "08:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "08:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "08:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "08:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "08:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "08:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "08:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "08:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "08:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "09:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "09:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "09:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "09:05"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "09:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "09:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_16",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "10:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "10:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "10:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "10:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "10:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "10:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "10:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "10:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "10:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "10:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "10:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "10:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "10:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "10:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "11:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "11:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "11:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "11:05"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "11:08"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "11:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "11:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_17",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "12:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "12:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "12:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "12:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "12:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "12:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "12:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "12:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "12:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "12:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "12:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "12:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "12:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "13:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "13:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "13:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "13:05"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "13:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "13:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_18",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "14:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "14:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "14:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "14:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "14:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "14:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "14:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "14:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "14:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "14:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "14:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "14:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "14:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "14:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "15:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "15:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "15:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "15:05"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "15:08"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "15:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "15:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_19",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "16:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "16:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "16:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "16:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "16:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "16:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "16:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "16:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "16:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "16:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "16:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "16:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "16:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "16:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "17:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "17:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "17:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "17:05"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "17:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "17:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_20",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "18:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "18:33"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "18:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "18:37"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "18:38"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "18:40"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "18:42"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "18:45"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "18:47"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "18:49"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "18:50"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "18:52"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "18:55"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "18:57"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "19:00"
+      },
+      {
+        "name": "Hohetann",
+        "time": "19:01"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "19:03"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "19:05"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "19:08"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "19:11"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "19:13"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_So_21",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "08:35"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "08:40"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "08:41"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "08:43"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "08:45"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "08:48"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "08:50"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "08:52"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "08:53"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "08:55"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "08:58"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "09:00"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "09:03"
+      },
+      {
+        "name": "Hohetann",
+        "time": "09:04"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "09:06"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "09:08"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "09:11"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "09:14"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "09:16"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_So_22",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "14:35"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "14:40"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "14:41"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "14:43"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "14:45"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "14:48"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "14:50"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "14:52"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "14:53"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "14:55"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "14:58"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "15:00"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "15:03"
+      },
+      {
+        "name": "Hohetann",
+        "time": "15:04"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "15:06"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "15:08"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "15:11"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "15:14"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "15:16"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_23",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Wurzbach, Gesamtschule",
+        "time": "12:30"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "13:11"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "13:09"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "13:03"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "13:01"
+      },
+      {
+        "name": "Hohetann",
+        "time": "12:59"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "12:58"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "12:55"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "12:53"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "12:50"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "12:48"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "12:47"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "12:45"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "12:43"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "12:40"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "12:38"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:35"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "12:36"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "12:32"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "12:31"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "12:30"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_24",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Wurzbach, Gesamtschule",
+        "time": "13:20"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "14:01"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "13:59"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "13:56"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "13:53"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "13:51"
+      },
+      {
+        "name": "Hohetann",
+        "time": "13:49"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "13:48"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "13:45"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "13:43"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "13:40"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "13:38"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "13:37"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "13:35"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "13:33"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "13:30"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "13:28"
+      },
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "06:19"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "13:25"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "13:26"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "13:22"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "13:21"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "13:20"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_25",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Wurzbach, Gesamtschule",
+        "time": "15:35"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "16:16"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "16:14"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "16:11"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "16:08"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "16:06"
+      },
+      {
+        "name": "Hohetann",
+        "time": "16:04"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "16:03"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "16:00"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "15:58"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "15:55"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "15:53"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "15:52"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "15:50"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "15:48"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "15:45"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "15:43"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "15:40"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "15:41"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "15:37"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "15:36"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "15:35"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_26",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "18:26"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "18:24"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "18:21"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "18:18"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "18:16"
+      },
+      {
+        "name": "Hohetann",
+        "time": "18:14"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "18:13"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "18:10"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "18:08"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "18:05"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "18:03"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "18:02"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "18:00"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "17:58"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "17:55"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "17:53"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "17:50"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "17:51"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "17:47"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "17:46"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "17:45"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_27",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "20:29"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "20:27"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "20:21"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "20:19"
+      },
+      {
+        "name": "Hohetann",
+        "time": "20:17"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "20:16"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "20:13"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "20:11"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "20:08"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "20:06"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "20:05"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "20:03"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "20:01"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "19:58"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "19:56"
+      },
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "20:19"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "19:53"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Mo_28",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "21:59"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "21:57"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "21:51"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "21:49"
+      },
+      {
+        "name": "Hohetann",
+        "time": "21:47"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "21:46"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "21:43"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "21:41"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "21:38"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "21:36"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "21:35"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "21:33"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "21:31"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "21:28"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "21:26"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "21:23"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_29",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "08:29"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "08:27"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "08:21"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "08:19"
+      },
+      {
+        "name": "Hohetann",
+        "time": "08:17"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "08:16"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "08:13"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "08:11"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "08:08"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "08:06"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "08:05"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "08:03"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "08:01"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "07:58"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "07:56"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "07:53"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "07:54"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "07:50"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "07:49"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "07:48"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_30",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "10:26"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "10:24"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "10:21"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "10:18"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "10:16"
+      },
+      {
+        "name": "Hohetann",
+        "time": "10:14"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "10:13"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "10:10"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "10:08"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "10:05"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "10:03"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "10:02"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "10:00"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "09:58"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "09:55"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "09:53"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "09:50"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "09:51"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "09:47"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "09:46"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "09:45"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_31",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "12:29"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "12:27"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "12:21"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "12:19"
+      },
+      {
+        "name": "Hohetann",
+        "time": "12:17"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "12:16"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "12:13"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "12:11"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "12:08"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "12:06"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "12:05"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "12:03"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "12:01"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "11:58"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "11:56"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "11:53"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "11:54"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "11:50"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "11:49"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "11:48"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_32",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "14:26"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "14:24"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "14:21"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "14:18"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "14:16"
+      },
+      {
+        "name": "Hohetann",
+        "time": "14:14"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "14:13"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "14:10"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "14:08"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "14:05"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "14:03"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "14:02"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "14:00"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "13:58"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "13:55"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "13:53"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "13:50"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "13:51"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "13:47"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "13:46"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "13:45"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_33",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "16:29"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "16:27"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "16:21"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "16:19"
+      },
+      {
+        "name": "Hohetann",
+        "time": "16:17"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "16:16"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "16:13"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "16:11"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "16:08"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "16:06"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "16:05"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "16:03"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "16:01"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "15:58"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "15:56"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "15:53"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "15:54"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "15:50"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "15:49"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "15:48"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_34",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "18:26"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "18:24"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "18:21"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "18:18"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "18:16"
+      },
+      {
+        "name": "Hohetann",
+        "time": "18:14"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "18:13"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "18:10"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "18:08"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "18:05"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "18:03"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "18:02"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "18:00"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "17:58"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "17:55"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "17:53"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "17:50"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "17:51"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "17:47"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "17:46"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "17:45"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_Sa_35",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "20:29"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "20:27"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "20:21"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "20:19"
+      },
+      {
+        "name": "Hohetann",
+        "time": "20:17"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "20:16"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "20:13"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "20:11"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "20:08"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "20:06"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "20:05"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "20:03"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "20:01"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "19:58"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "19:56"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "19:53"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_So_36",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "10:26"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "10:24"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "10:21"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "10:18"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "10:16"
+      },
+      {
+        "name": "Hohetann",
+        "time": "10:14"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "10:13"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "10:10"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "10:08"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "10:05"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "10:03"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "10:02"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "10:00"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "09:58"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "09:55"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "09:53"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "09:50"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_So_37",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "14:26"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "14:24"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "14:21"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "14:18"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "14:16"
+      },
+      {
+        "name": "Hohetann",
+        "time": "14:14"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "14:13"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "14:10"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "14:08"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "14:05"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "14:03"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "14:02"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "14:00"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "13:58"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "13:55"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "13:53"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "13:50"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_So_38",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "16:29"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "16:27"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "16:21"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "16:19"
+      },
+      {
+        "name": "Hohetann",
+        "time": "16:17"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "16:16"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "16:13"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "16:11"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "16:08"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "16:06"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "16:05"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "16:03"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "16:01"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "15:58"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "15:56"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "15:53"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Unb_So_39",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "18:26"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "18:24"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "18:21"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "18:18"
+      },
+      {
+        "name": "Abzweig Blechhammer",
+        "time": "18:16"
+      },
+      {
+        "name": "Hohetann",
+        "time": "18:14"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "18:13"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "18:10"
+      },
+      {
+        "name": "Thierbach, Ort",
+        "time": "18:08"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "18:05"
+      },
+      {
+        "name": "Liebschütz, Kirche",
+        "time": "18:03"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "18:02"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "18:00"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "17:58"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "17:55"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "17:53"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "17:50"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Mo_40",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "11:37"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "05:39"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "05:40"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "05:43"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "05:44"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "05:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "05:48"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "05:51"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "05:54"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "05:56"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "05:57"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "06:00"
+      },
+      {
+        "name": "Bad Lemnitz, Grundschule",
+        "time": "07:45"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Mo_41",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "15:37"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "06:39"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "06:40"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "06:43"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "06:44"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "06:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "06:48"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "06:51"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "06:54"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "06:56"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "06:57"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "07:00"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_42",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "08:39"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "08:40"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "08:43"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "08:44"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "08:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "08:48"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "08:51"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "08:54"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "08:56"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "08:57"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "09:01"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "09:05"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "09:07"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "09:08"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "09:10"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_43",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "10:39"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "10:40"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "10:43"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "10:44"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "10:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "10:48"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "10:51"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "10:54"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "10:56"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "10:57"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "11:01"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "11:05"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "11:07"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "11:08"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "11:10"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_44",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:39"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "12:40"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "12:43"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "12:44"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "12:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "12:48"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "12:51"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "12:54"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "12:56"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "12:57"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "13:01"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "13:05"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "13:07"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "13:08"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "13:10"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_45",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "14:39"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "14:40"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "14:43"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "14:44"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "14:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "14:48"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "14:51"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "14:54"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "14:56"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "14:57"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "15:01"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "15:05"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "15:07"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "15:08"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "15:10"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_46",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "16:39"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "16:40"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "16:43"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "16:44"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "16:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "16:48"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "16:51"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "16:54"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "16:56"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "16:57"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "17:01"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "17:05"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "17:07"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "17:08"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "17:10"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_47",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "18:38"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "18:39"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "18:42"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "18:43"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "18:44"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "18:47"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "18:50"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "18:53"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "18:55"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "18:56"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "19:02"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "19:04"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "19:05"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "19:07"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_So_48",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "10:34"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "10:35"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "10:38"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "10:39"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "10:40"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "10:43"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "10:46"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "10:49"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "10:51"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "10:52"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "10:56"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "11:00"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "11:02"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "11:03"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "11:05"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_So_49",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "14:34"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "14:35"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "14:38"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "14:39"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "14:40"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "14:43"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "14:46"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "14:49"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "14:51"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "14:52"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "14:56"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "15:00"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "15:02"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "15:03"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "15:05"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_So_50",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "16:34"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "16:35"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "16:38"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "16:39"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "16:40"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "16:43"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "16:46"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "16:49"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "16:51"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "16:52"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "16:56"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "17:00"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "17:02"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "17:03"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "17:05"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Mo_51",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Grundschule",
+        "time": "11:25"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "05:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "05:54"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "05:55"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "05:57"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "06:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "06:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "06:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "06:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "06:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "06:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "06:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "06:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "06:20"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Mo_52",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Grundschule",
+        "time": "12:30"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "07:00"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "07:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "07:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "07:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "07:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "07:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "07:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "07:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "07:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "07:20"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Mo_53",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Grundschule",
+        "time": "13:15"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "07:17"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "07:19"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "07:20"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "07:22"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "07:28"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "07:29"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "07:31"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "07:34"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "07:37"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "07:40"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "07:41"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "07:42"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "07:45"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_54",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "07:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "07:54"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "07:55"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "07:57"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "08:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "08:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "08:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "08:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "08:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "08:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "08:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "08:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "08:20"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_55",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "09:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "09:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "09:53"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "09:55"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "09:59"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "10:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "10:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "10:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "10:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "10:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "10:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "10:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "10:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "10:20"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_56",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "11:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "11:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "11:53"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "11:55"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "11:59"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "12:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "12:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "12:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "12:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "12:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "12:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "12:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "12:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:20"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_57",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "13:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "13:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "13:53"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "13:55"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "13:59"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "14:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "14:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "14:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "14:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "14:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "14:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "14:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "14:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "14:20"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_58",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "15:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "15:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "15:53"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "15:55"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "15:59"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "16:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "16:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "16:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "16:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "16:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "16:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "16:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "16:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "16:20"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_59",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "17:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "17:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "17:53"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "17:55"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "17:59"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "18:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "18:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "18:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "18:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "18:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "18:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "18:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "18:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "18:20"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_Sa_60",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "19:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "19:54"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "19:55"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "19:57"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "20:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "20:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "20:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "20:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "20:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "20:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "20:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "20:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "20:20"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_So_61",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "11:10"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "11:13"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "11:14"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "11:16"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "11:19"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "11:22"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "11:25"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "11:26"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "11:27"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "11:30"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_So_62",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "15:10"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "15:13"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "15:14"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "15:16"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "15:19"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "15:22"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "15:25"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "15:26"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "15:27"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "15:30"
+      }
+    ]
+  },
+  {
+    "line": "732",
+    "trip": "732_Unb_So_63",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "17:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "17:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "17:53"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "17:55"
+      },
+      {
+        "name": "Schieferpark - Staatsbruch",
+        "time": "17:59"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "18:03"
+      },
+      {
+        "name": "Abzweig Steinheid",
+        "time": "18:04"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "18:06"
+      },
+      {
+        "name": "Hof Geschwenda",
+        "time": "18:09"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "18:12"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "18:15"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "18:16"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "18:17"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "18:20"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_64",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "05:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "05:36"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "05:37"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "05:40"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "05:41"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "05:42"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "05:45"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "05:48"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "05:51"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "05:54"
+      },
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "05:57"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_65",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "11:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "06:36"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "06:37"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "06:40"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "06:41"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "06:42"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "06:45"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "06:48"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "06:51"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "06:54"
+      },
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "06:57"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_66",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "13:34"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "08:36"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "08:37"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "08:40"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "08:41"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "08:42"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "08:45"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "08:48"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "08:51"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "08:54"
+      },
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "08:57"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Sa_67",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "13:36"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "09:38"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "09:39"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "09:42"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "09:43"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "09:44"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "09:47"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "09:50"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "09:53"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "09:56"
+      },
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "09:59"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Sa_68",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "15:36"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "11:38"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "11:39"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "11:42"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "11:43"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "11:44"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "11:47"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "11:50"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "11:53"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "11:56"
+      },
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "11:59"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_So_69",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "11:39"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "11:40"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "11:43"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "11:44"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "11:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "11:48"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "11:51"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "11:54"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "11:57"
+      },
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "12:00"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_So_70",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "15:39"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "15:40"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "15:43"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "15:44"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "15:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "15:48"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "15:51"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "15:54"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "15:57"
+      },
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "16:00"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_71",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "06:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "06:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "06:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "06:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "06:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "06:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "06:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "06:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "06:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_72",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "07:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "07:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "07:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "07:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "07:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "07:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "07:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "07:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "07:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_73",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "07:26"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "07:29"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "07:32"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "07:35"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "07:38"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "07:41"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "07:42"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "07:45"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_74",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "09:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "09:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "09:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "09:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "09:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "09:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "09:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "09:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "09:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_75",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "12:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "12:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "12:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "12:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "12:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "12:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "12:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "12:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_76",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "12:59"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "13:02"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "13:05"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "13:08"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "13:11"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "13:14"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "13:15"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "13:16"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "13:19"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_77",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "14:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "14:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "14:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "14:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "14:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "14:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "14:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "14:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "14:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_78",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "16:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "16:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "16:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "16:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "16:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "16:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "16:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "16:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "16:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_79",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "18:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "18:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "18:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "18:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "18:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "18:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "18:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "18:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "18:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Mo_80",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "20:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "20:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "20:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "20:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "20:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "20:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "20:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "20:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "20:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Sa_81",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "10:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "10:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "10:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "10:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "10:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "10:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "10:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "10:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "10:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Sa_82",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "12:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "12:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "12:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "12:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "12:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "12:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "12:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "12:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Sa_83",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "14:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "14:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "14:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "14:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "14:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "14:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "14:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "14:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "14:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_Sa_84",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "16:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "16:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "16:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "16:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "16:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "16:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "16:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "16:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "16:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_So_85",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "12:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "12:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "12:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "12:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "12:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "12:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "12:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "12:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:24"
+      }
+    ]
+  },
+  {
+    "line": "735",
+    "trip": "735_Unb_So_86",
+    "direction": "Unbekannt",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "16:04"
+      },
+      {
+        "name": "Altenfeld, Kirche",
+        "time": "16:07"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "16:10"
+      },
+      {
+        "name": "Abzweig Schneidemühle",
+        "time": "16:13"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "16:16"
+      },
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "16:19"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "16:20"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "16:21"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "16:24"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Mo_87",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Schule",
+        "time": "13:15"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "06:05"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "06:07"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "06:08"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "06:10"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "06:13"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "06:15"
+      },
+      {
+        "name": "Unterlind",
+        "time": "06:17"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "06:20"
+      },
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "06:21"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Sa_88",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "09:12"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "09:14"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "09:15"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "09:17"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "09:20"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "09:22"
+      },
+      {
+        "name": "Unterlind",
+        "time": "09:24"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "09:27"
+      },
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "09:28"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Sa_89",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "13:12"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "13:14"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "13:15"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "13:17"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "13:20"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "13:22"
+      },
+      {
+        "name": "Unterlind",
+        "time": "13:24"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "13:27"
+      },
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "13:28"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Sa_90",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "17:12"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "17:14"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "17:15"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "17:17"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "17:20"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "17:22"
+      },
+      {
+        "name": "Unterlind",
+        "time": "17:24"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "17:27"
+      },
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "17:28"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Mo_91",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "06:39"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "06:40"
+      },
+      {
+        "name": "Unterlind",
+        "time": "06:43"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "06:45"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "06:47"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "06:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "06:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "06:53"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "06:55"
+      },
+      {
+        "name": "Bad Lemnitz, Grundschule",
+        "time": "07:45"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Mo_92",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "07:29"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "07:30"
+      },
+      {
+        "name": "Unterlind",
+        "time": "07:33"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "07:35"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "07:37"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "07:40"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "07:42"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "07:43"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Mo_93",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "08:39"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "08:40"
+      },
+      {
+        "name": "Unterlind",
+        "time": "08:43"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "08:45"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "08:47"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "08:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "08:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "08:53"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "08:55"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Mo_94",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "12:39"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "12:40"
+      },
+      {
+        "name": "Unterlind",
+        "time": "12:43"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "12:45"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "12:47"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "12:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "12:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "12:53"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "12:55"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Mo_95",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "13:39"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "13:40"
+      },
+      {
+        "name": "Unterlind",
+        "time": "13:43"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "13:45"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "13:47"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "13:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "13:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "13:53"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "13:55"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Mo_96",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "14:29"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "14:30"
+      },
+      {
+        "name": "Unterlind",
+        "time": "14:33"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "14:35"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "14:37"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "14:40"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "14:42"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "14:43"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "14:45"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Mo_97",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "16:39"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "16:40"
+      },
+      {
+        "name": "Unterlind",
+        "time": "16:43"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "16:45"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "16:47"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "16:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "16:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "16:53"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "16:55"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Mo_98",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "18:39"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "18:40"
+      },
+      {
+        "name": "Unterlind",
+        "time": "18:43"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "18:45"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "18:47"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "18:50"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "18:52"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "18:53"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "18:55"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Sa_99",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "09:31"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "09:32"
+      },
+      {
+        "name": "Unterlind",
+        "time": "09:35"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "09:37"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "09:39"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "09:42"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "09:44"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "09:45"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "09:47"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Sa_100",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "13:31"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "13:32"
+      },
+      {
+        "name": "Unterlind",
+        "time": "13:35"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "13:37"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "13:39"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "13:42"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "13:44"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "13:45"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "13:47"
+      }
+    ]
+  },
+  {
+    "line": "739",
+    "trip": "739_Unb_Sa_101",
+    "direction": "Unbekannt",
+    "day_type": "Samstag",
+    "stops": [
+      {
+        "name": "Lichtenhain, Sportplatz",
+        "time": "17:31"
+      },
+      {
+        "name": "Lichtenhain, Ort",
+        "time": "17:32"
+      },
+      {
+        "name": "Unterlind",
+        "time": "17:35"
+      },
+      {
+        "name": "Rabenäussig",
+        "time": "17:37"
+      },
+      {
+        "name": "Grüne Wiese",
+        "time": "17:39"
+      },
+      {
+        "name": "Alexanderberg",
+        "time": "17:42"
+      },
+      {
+        "name": "Bad Lemnitz, Rehaklinik",
+        "time": "17:44"
+      },
+      {
+        "name": "Bad Lemnitz, Rathaus",
+        "time": "17:45"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbrunnen",
+        "time": "17:47"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "RWB_Unb_Wo_102",
+    "direction": "Unbekannt",
+    "day_type": "Wochenende und Feiertage",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbr. D",
+        "time": "10:00"
+      },
+      {
+        "name": "Schieferp. - Staatsbruch",
+        "time": "10:09"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "10:13"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "10:16"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "10:21"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "10:27"
+      },
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "10:31"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "10:38"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "10:42"
+      },
+      {
+        "name": "Lichtentanne, ZOB St. A",
+        "time": "10:45"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "10:50"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "10:53"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "10:56"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "11:01"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "11:04"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "11:08"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "11:12"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "RWB_Unb_Wo_103",
+    "direction": "Unbekannt",
+    "day_type": "Wochenende und Feiertage",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbr. D",
+        "time": "13:00"
+      },
+      {
+        "name": "Schieferp. - Staatsbruch",
+        "time": "13:09"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "13:13"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "13:16"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "13:21"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "13:25"
+      },
+      {
+        "name": "Lichtentanne, ZOB St. A",
+        "time": "13:28"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "13:33"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "13:36"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "13:39"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "13:44"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "13:47"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "13:51"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "13:55"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "RWB_Unb_Wo_104",
+    "direction": "Unbekannt",
+    "day_type": "Wochenende und Feiertage",
+    "stops": [
+      {
+        "name": "Bad Lemnitz, Burgbr. D",
+        "time": "16:00"
+      },
+      {
+        "name": "Schieferp. - Staatsbruch",
+        "time": "16:09"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "16:13"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "16:16"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "16:21"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "16:25"
+      },
+      {
+        "name": "Lichtentanne, ZOB St. A",
+        "time": "16:28"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "16:33"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "16:36"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "16:39"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "16:44"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "16:47"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "16:51"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "16:55"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "RWB_Unb_Wo_105",
+    "direction": "Unbekannt",
+    "day_type": "Wochenende und Feiertage",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "11:15"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "11:19"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "11:23"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "11:26"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "11:31"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "11:34"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "11:37"
+      },
+      {
+        "name": "Lichtentanne, ZOB St. A",
+        "time": "11:42"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "11:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "11:49"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "11:54"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "11:57"
+      },
+      {
+        "name": "Schieferp. - Staatsbruch",
+        "time": "12:01"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbr. D",
+        "time": "12:10"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "RWB_Unb_Wo_106",
+    "direction": "Unbekannt",
+    "day_type": "Wochenende und Feiertage",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "14:15"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "14:19"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "14:23"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "14:26"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "14:31"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "14:34"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "14:37"
+      },
+      {
+        "name": "Lichtentanne, ZOB St. A",
+        "time": "14:42"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "14:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "14:49"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "14:54"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "14:57"
+      },
+      {
+        "name": "Schieferp. - Staatsbruch",
+        "time": "15:01"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbr. D",
+        "time": "15:10"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "RWB_Unb_Wo_107",
+    "direction": "Unbekannt",
+    "day_type": "Wochenende und Feiertage",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "17:15"
+      },
+      {
+        "name": "Burg Frankenblick",
+        "time": "17:19"
+      },
+      {
+        "name": "Felsentreppe",
+        "time": "17:23"
+      },
+      {
+        "name": "Steinermühle",
+        "time": "17:26"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "17:31"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "17:34"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "17:37"
+      },
+      {
+        "name": "Lichtentanne, ZOB St. A",
+        "time": "17:42"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "17:45"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "17:49"
+      },
+      {
+        "name": "Heinrichshütte",
+        "time": "17:55"
+      },
+      {
+        "name": "Altenfeld, Bahnhof",
+        "time": "17:59"
+      },
+      {
+        "name": "Heberndorf, Ort",
+        "time": "18:06"
+      },
+      {
+        "name": "Haselbach, Linde",
+        "time": "18:11"
+      },
+      {
+        "name": "Steinheid, Ort",
+        "time": "18:14"
+      },
+      {
+        "name": "Schieferp. - Staatsbruch",
+        "time": "18:18"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbr. D",
+        "time": "18:27"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "RWB_Unb_Mo_108",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Wurzbach, Gesamtschule",
+        "time": "08:15"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "08:40"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "10:35"
+      },
+      {
+        "name": "Wurzbach, Gesamtschule",
+        "time": "11:00"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "RWB_Unb_Mo_109",
+    "direction": "Unbekannt",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Wurzbach, Gesamtschule",
+        "time": "10:10"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "10:35"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "12:50"
+      },
+      {
+        "name": "Wurzbach, Gesamtschule",
+        "time": "13:15"
+      }
+    ]
+  },
+  {
+    "line": "731",
+    "trip": "731_Dienst_101",
+    "direction": "Liebschütz",
+    "day_type": "Montag - Freitag",
+    "stops": [
+      {
+        "name": "Lichtentanne, Am Lichtenanger",
+        "time": "04:55"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "04:57"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "04:58"
+      },
+      {
+        "name": "Lichtentanne, Gewerbepark West",
+        "time": "04:59"
+      },
+      {
+        "name": "Abzweig Köhlersgraben",
+        "time": "05:01"
+      },
+      {
+        "name": "Eichichtsee",
+        "time": "05:03"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "05:05"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "05:08"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "799_Sonntag_03",
+    "direction": "Bad Lemnitz",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "10:00"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbr. D",
+        "time": "11:12"
+      }
+    ]
+  },
+  {
+    "line": "RWB",
+    "trip": "799_Sonntag_04",
+    "direction": "Bad Lemnitz",
+    "day_type": "Sonn- und Feiertag",
+    "stops": [
+      {
+        "name": "Wurzbach, Markt",
+        "time": "17:15"
+      },
+      {
+        "name": "Bad Lemnitz, Burgbr. D",
+        "time": "18:27"
+      }
+    ]
+  }
+]

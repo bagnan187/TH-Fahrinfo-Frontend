@@ -1,0 +1,52 @@
+[
+  {
+    "line": "731",
+    "trip": "731_1",
+    "stops": [
+      {
+        "name": "Lichtentanne, Freiheit",
+        "time": "06:31"
+      },
+      {
+        "name": "Lichtentanne, Jakobipark",
+        "time": "06:32"
+      },
+      {
+        "name": "Lichtentanne, Markt",
+        "time": "06:33"
+      },
+      {
+        "name": "Lichtentanne, ZOB",
+        "time": "06:36"
+      },
+      {
+        "name": "Lichtentanne, Hönbacher Str.",
+        "time": "06:38"
+      },
+      {
+        "name": "Leuschnitz, B85",
+        "time": "06:50"
+      },
+      {
+        "name": "Liebschütz, Ort",
+        "time": "06:54"
+      },
+      {
+        "name": "Am Rennsteig",
+        "time": "07:02"
+      },
+      {
+        "name": "Cursdorf",
+        "time": "07:39"
+      },
+      {
+        "name": "Wurzbach, Neue Siedlung",
+        "time": "08:03"
+      },
+      {
+        "name": "Wurzbach, Markt",
+        "time": "08:05"
+      }
+    ]
+  }
+]
